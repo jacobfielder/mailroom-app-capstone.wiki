@@ -1,0 +1,1 @@
+# REPO to APP then through code: front end, api/, backend, database, and back
