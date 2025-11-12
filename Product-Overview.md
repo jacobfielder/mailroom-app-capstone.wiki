@@ -1,0 +1,7 @@
+Our team is developing a full-stack web application designed as a Package Management System (PMS) specifically for the University of North Alabama Mailroom. The product aims to be a replacement for the current system UNA uses to track and manage packages. While the primary focus is on a singular product, the system includes multiple interconnected modules that serve different user roles and business needs.
+
+The PMS targets two main user types: managers and owners. Managers have oversight of all users and packages, allowing them to check-in/check-out packages, send automated emails, assign mailboxes to students, and perform Create, Read, and Update operations on packages.
+
+To guide development, the team has compiled at least seven key references, including photos and videos of the current system, the current user interface, and both good and bad design patterns. These references inform both the functionality and usability of our PSM, ensuring we implement best practices while avoiding common pitfalls. Current system pictures: https://drive.google.com/drive/folders/1SMnoJKD1E5isE5E-d3UKeWSqhcnakil5?usp=drive_link Photos and videos include current system interfaces, dashboards, management tools, and manager views.
+
+This product seeks to provide a robust yet user-friendly platform that manages packages in real time, improving communication, reducing errors, and helping the UNA Mailroom optimize its day-to-day operations.
